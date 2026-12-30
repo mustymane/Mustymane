@@ -4,7 +4,7 @@
 
 <img width="1000" height="13" alt="image" src="https://github.com/user-attachments/assets/9d1d9eef-bf8a-48cd-b183-71bd7c043976" />
 
-<p align="center">
+<div align="center"> 
   
 ![lookitsme](https://static.wikia.nocookie.net/fridaynightfunking/images/4/45/StevenArt2.png/revision/latest?cb=20231101031632)
 </p>
