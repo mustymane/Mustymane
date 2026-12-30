@@ -19,3 +19,4 @@
 <details align="center"><summary>  " it'll be over soon, mikey. "  </summary>
 <p dir="auto"><math-renderer class="js-inline-math" style="display: inline-block" data-run-id="9c4f6f992c598d94713b8ab14326dc28" data-catalyst=""><math xmlns="http://www.w3.org/1998/Math/MathML">
 
+![charizard banner](https://64.media.tumblr.com/90669478e7390f8e6d3869b80d1912ec/2d8cbff5f65182c7-05/s500x750/a96681215b7822f959c517a2184142dc95622bb9.gifv)
